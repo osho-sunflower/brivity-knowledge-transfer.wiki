@@ -1,6 +1,10 @@
 Install Heroku CLI:
 
 ```bash
+# mac
+brew install heroku
+
+# debian
 sudo snap install --classic heroku
 ```
 

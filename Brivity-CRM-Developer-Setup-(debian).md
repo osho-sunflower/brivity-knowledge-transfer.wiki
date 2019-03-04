@@ -1,8 +1,4 @@
-# Brivity Core
-
-## Developer Setup (debian)
-
-### Dependencies
+## Installing Dependencies
 
 First you must install the basic packages required:
 
@@ -123,7 +119,7 @@ gem install foreman
 yarn install
 ```
 
-##### Database Setup:
+## Database Setup:
 
 Edit the file `database.yml` inside the `config` directory of the project and enter your PostgreSQL credentials.
 
@@ -140,7 +136,7 @@ Import data into ElasticSearch:
 bundle exec rake elasticsearch:import_data
 ```
 
-## Run application locally
+## Run Application Locally
 
 Edit `Procfile.dev` and comment the `sneakers-workers` startup command.
 

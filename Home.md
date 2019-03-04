@@ -8,5 +8,5 @@ Brivity CRM:
     * [Developer Setup (debian)](https://github.com/osho-sunflower/brivity-knowledge-transfer/wiki/Brivity-CRM-Developer-Setup-(debian))
     * [Developer Setup (mac)](https://github.com/nvntd/brivity-core/blob/master/README.md)
 * Deployment:
-    * [Deploying to testing environments](https://github.com/nvntd/brivity-core/blob/master/README.md#deployment)
+    * [Deploying to testing environments](https://github.com/nvntd/brivity-core/blob/master/README.md#deploying)
     * [Deploying to Production](https://github.com/nvntd/gnosis/wiki/Deploying-Brivity-Core)

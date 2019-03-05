@@ -86,7 +86,8 @@ Install the other needed programs:
 ```bash
 # Oracle JDK 8
 sudo add-apt-repository ppa:webupd8team/java 
-sudo apt install oracle-java8-installer oracle-java8-set-default
+sudo apt install oracle-java8-installer
+sudo apt install oracle-java8-set-default
 
 # ElasticSearch
 wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -

@@ -50,8 +50,8 @@ npm install -g yarn@1.12.3
 Install PostgreSQL@9.4:
 
 ```bash
-sudo add-apt-repository "deb https://apt.postgresql.org/pub/repos/apt `lsb_release -sc`-pgdg main"
 wget --quiet -O - https://postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
+sudo add-apt-repository "deb https://apt.postgresql.org/pub/repos/apt `lsb_release -sc`-pgdg main"
 sudo apt update
 sudo apt-get install postgresql-9.4 libpq-dev
 ```

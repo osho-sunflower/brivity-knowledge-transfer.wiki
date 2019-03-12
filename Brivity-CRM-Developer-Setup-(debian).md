@@ -10,8 +10,8 @@ Install `rvm` to manage your ruby versions:
 
 ```bash
 sudo apt-add-repository -y ppa:rael-gc/rvm
-sudo apt-get update
-sudo apt-get install rvm
+sudo apt update
+sudo apt install rvm
 ```
 
 At terminal window, click `Edit > Preferences`, select your profile, then under `Command` tab check `Run command as a login shell` and then restart your system.
@@ -53,7 +53,7 @@ Install PostgreSQL@9.4:
 wget --quiet -O - https://postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
 sudo add-apt-repository "deb https://apt.postgresql.org/pub/repos/apt `lsb_release -sc`-pgdg main"
 sudo apt update
-sudo apt-get install postgresql-9.4 libpq-dev
+sudo apt install postgresql-9.4 libpq-dev
 ```
 
 Login into psql shell and set the password for the default user `postgres`:
@@ -86,6 +86,7 @@ Install the other needed programs:
 ```bash
 # Oracle JDK 8
 sudo add-apt-repository ppa:webupd8team/java 
+sudo apt update
 sudo apt install oracle-java8-installer
 sudo apt install oracle-java8-set-default
 

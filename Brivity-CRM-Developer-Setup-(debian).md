@@ -142,6 +142,26 @@ bundle exec rake elasticsearch:import_data
 
 Edit `Procfile.dev` and comment the `sneakers-workers` startup command.
 
+Edit `/config/environments/development.rb` and replace lines 102 to 112 with the following:
+```bash
+ENV['TIMELINES_SERVICE_URL'] = 'https://timelines.brivity-staging.com'
+ENV['TIMELINES_SERVICE_TOKEN'] = '1d882f162b7fc1d018e6434c041b86c76b0beb8161a862911057f3236e36f7feea124273'
+
+ENV['ASSIGNED_PLANS_SERVICE_URL'] = 'http://192.168.1.13:3030'
+ENV['ASSIGNED_PLANS_SERVICE_TOKEN'] = 'dev'
+
+ENV['TASKS_SERVICE_URL'] = 'http://192.168.1.13:3070'
+ENV['TASKS_SERVICE_TOKEN'] = 'dev'
+
+ENV['NOTIFICATIONS_SERVICE_URL'] = 'http://localhost:3060/api/v1/notifications'
+ENV['NOTIFICATIONS_SERVICE_TOKEN'] = 'dev'
+
+ENV['FCM_SERVICE_URL'] = 'https://glk656yx6f.execute-api.us-east-1.amazonaws.com'
+ENV['FCM_SERVICE_TOKEN'] = 'A4uv4Q5MgN56cGLChBVzh8rPrsa3HC3Iajy3XT4f'
+
+ENV['DEVISE_JWT_SECRET_KEY'] = '21350b5fecf5f23642a4d5fada50b34ec437eef46b5bb5717dbd2c5a289949aeed53eb87f9ef00ae1a677acb4e63b83665d13b48cecbcec5abc9836f301bbb01'
+```
+
 Start the server locally:
 
 ```bash

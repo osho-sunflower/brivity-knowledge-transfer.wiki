@@ -110,6 +110,14 @@ sudo systemctl start memcached
 sudo systemctl enable memcached
 ```
 
+## Project Setup:
+
+Clone the project repository:
+
+```bash
+git clone https://github.com/nvntd/brivity-core
+```
+
 Go to the project directory and install the dependencies:
 
 ```bash

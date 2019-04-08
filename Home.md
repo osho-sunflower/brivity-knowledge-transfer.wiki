@@ -18,4 +18,4 @@ Refer the sections below for detailed instructions regarding Brivity operations.
 
 ## Brivity CMA
 * Development:
-    * [Developer Setup (debian)]()
+    * [Developer Setup (debian)](https://github.com/osho-sunflower/brivity-knowledge-transfer/wiki/Brivity-CMA-Developer-Setup-(debian))

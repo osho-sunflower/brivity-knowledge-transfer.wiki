@@ -151,7 +151,8 @@ bundle exec rake elasticsearch:import_data
 Edit `Procfile.dev` and comment the `sneakers-workers` startup command.
 
 Edit `/config/environments/development.rb` and replace lines 102 to 112 with the following:
-```bash
+
+```ruby
 ENV['TIMELINES_SERVICE_URL'] = 'https://timelines.brivity-staging.com'
 ENV['TIMELINES_SERVICE_TOKEN'] = '1d882f162b7fc1d018e6434c041b86c76b0beb8161a862911057f3236e36f7feea124273'
 

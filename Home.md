@@ -14,7 +14,7 @@ Refer the sections below for detailed instructions regarding Brivity operations.
     * [Deployment Setup](https://github.com/osho-sunflower/brivity-knowledge-transfer/wiki/Brivity-CRM-Deployment-Setup)
     * [Deploying to Testing Environments](https://github.com/nvntd/brivity-core/blob/master/README.md#deploying)
     * [Deploying to Production](https://github.com/nvntd/gnosis/wiki/Deploying-Brivity-Core)
-* [Task Allocation](https://docs.google.com/spreadsheets/d/13quFksc1hDds34iZUkXZXkV6gSu33o5TCXcL0chVcVc)
+* [Work Tracking](https://docs.google.com/spreadsheets/d/13quFksc1hDds34iZUkXZXkV6gSu33o5TCXcL0chVcVc)
 
 ## Brivity CMA
 * [Workflow](https://github.com/nvntd/brivity-cma/wiki/Brivity-CMA-Development-Process)
